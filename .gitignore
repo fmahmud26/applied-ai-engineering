@@ -1,0 +1,66 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Java
+*.class
+*.jar
+*.war
+target/
+.gradle/
+# The Gradle wrapper only works if its jar is committed.
+!**/gradle/wrapper/gradle-wrapper.jar
+
+# Terraform. .terraform.lock.hcl stays tracked so provider versions are pinned.
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+*.tfplan
+crash.log
+
+# IDE and OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# Data and model directories. Anchored so that a source package
+# called "models" or "data" is not ignored by accident.
+/data/
+/models/
+/projects/*/data/
+/projects/*/models/
+
+# Data and model files anywhere
+*.parquet
+*.feather
+*.arrow
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.joblib
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+*.gguf
