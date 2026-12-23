@@ -1,0 +1,24 @@
+[project]
+name = "applied-ai-engineering"
+version = "0.1.0"
+description = "My notes and projects on applied AI engineering."
+readme = "README.md"
+license = "MIT"
+requires-python = "==3.12.*"
+dependencies = []
+
+# Ruff is not listed here. pre-commit installs it, so its version lives in one place.
+[dependency-groups]
+dev = [
+  "pre-commit>=4.7",
+  "pytest>=9.2",
+]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
